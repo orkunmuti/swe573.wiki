@@ -1,4 +1,3 @@
-## Assignment 1
 ### Description
 **Objective**: Setup your project repository and perform basic research.
 Learn about and customize your repository by doing the following:

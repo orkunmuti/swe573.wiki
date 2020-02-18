@@ -3,7 +3,7 @@
 Learn about and customize your repository by doing the following:
 - [x] 1. Create a GitHub repository.
 
-- [ ] 2. Send me the GitHub repository URL via Piazza.
+- [x] 2. Send me the GitHub repository URL via Piazza.
 
 - [x] 3. Modify the readme part of your repository to describe the nature of your repository.
 
@@ -11,7 +11,7 @@ Learn about and customize your repository by doing the following:
 
 - [x] 5. Create issues and assign them to the appropriate persons (may be yourself).
 
-- [ ] 6. Create a page to document the following research you will perform:
+- [x] 6. Create a page to document the following research you will perform:
    * Study git as a version management system. There are many guides and videos you can watch. I recommend Git For Ages 4 And Up (https://youtu.be/1ffBJ4sVUb4). It is long, but very good.
 
    * Examine Wikidata (https://www.wikidata.org). Perform some tests with its API.
@@ -31,7 +31,7 @@ keep it up to date on regular basis.
 It is possible to create a GitHub repo from your home page if you are signed in as shown below, this repo is opened that way.
 ![Create GitHub repo](https://i.imgur.com/rQRFWGQ.png)
 
-- [ ] 2. Send me the GitHub repository URL via Piazza.
+- [x] 2. Send me the GitHub repository URL via Piazza.
 
 It is possible to send direct message to your instructor on Piazza by these steps:
 * Login to system
@@ -54,4 +54,6 @@ You can add issues to your repository by going to issues section from GitHub int
 
 While creating an issue, there is an option to assign people to make them responsible for the tasks (can be seen on right panel). It is also possible to assign people to the issue later. In this case, I assigned myself.
 
-- [ ] 6. Create a page to document the following research you will perform:
+- [x] 6. Create a page to document the following research you will perform:
+
+The research is done on Git and WikiData. Detailed explanation can be found on [research page](https://github.com/mutisama/swe573/wiki/Research).

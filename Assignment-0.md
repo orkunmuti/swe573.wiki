@@ -20,3 +20,10 @@ For each week, write the following whenever you do work on your project:
 This assignment is to be done for all other assignments. The list is shown below.
 
 - [x] Assignment 1
+
+| Task                                 	| Duration(hour) 	| Type of work              	|
+|--------------------------------------	|----------------	|---------------------------	|
+| Create Github, open issues, labels.. 	| 2              	| Implementation            	|
+| Create documentation, wiki, readme   	| 4              	| Implementation            	|
+| Research Git                         	| 2              	| Research                  	|
+| Research WikiData                    	| 1              	| Research / Implementation 	|

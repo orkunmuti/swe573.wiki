@@ -43,3 +43,99 @@ I watched these two videos on PluralSight to gain better knowledge on Git:
 
 * [The Big Picture](https://www.pluralsight.com/courses/git-big-picture)
 * [Mastering Git](https://www.pluralsight.com/courses/mastering-git)
+
+# WikiData
+
+WikiData is a project that founded by Wikimedia to allow people to reach to a structured knowledge. In laymen terms, it is document oriented database. It is possible to reach knowledge through open API that WikiData provides. Every item is reachable by their id.
+
+Explanation of each part of the URL:
+
+* http://www.wikidata.org/w/api.php is the main endpoint.
+
+* action=wbgetentities tells the API to get the data for Wikibase entities.
+
+* sites=enwiki means get the data from English Wikipedia.
+
+* titles=Berlin indicates the title of the page to get data from.
+
+* props=descriptions indicates properties to get from the entities, in this case the property is the descriptions of the entities.
+
+* languages=en means filter the results down to the English language.
+
+* format=json indicates JSON output, which is the recommended output format.
+
+More details can be found [here](https://www.mediawiki.org/wiki/Wikibase/API).
+
+Example request to the API:
+
+**The request:**
+Get the item for page "Berlin" on English Wikipedia.
+
+`https://www.wikidata.org/w/api.php?action=wbgetentities&sites=enwiki&titles=Berlin&props=descriptions&languages=en&format=json`
+
+**The response:**
+
+`{
+"entities": {
+"Q64": {
+"type": "item",
+"id": "Q64",
+"descriptions": {
+"en": {
+"language": "en",
+"value": "capital and largest city of Germany"
+}
+}
+}
+},
+"success": 1
+}`
+
+It is also possible to query the database by SPARQL. SPARQL is a query language like SQL to query the RDF databases. In those kind of databases, items are link to each other like graph databases. You can `https://query.wikidata.org/` endpoint to query the database.
+
+**The Request**
+
+`SELECT ?country
+WHERE 
+{
+  ?country   wdt:P463     wd:Q458.
+  #country   #member of   #European Union
+}`
+
+**The response**
+
+`{
+  "head" : {
+    "vars" : [ "person", "personLabel", "image" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q153194"
+      },
+      "image" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/Appleton.jpg"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Edward Victor Appleton"
+      }
+    }, {
+      "person" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q153201"
+      },
+      "image" : {
+        "type" : "uri",
+        "value" : "http://commons.wikimedia.org/wiki/Special:FilePath/John%20Robert%20Schrieffer%201972.jpg"
+      },
+      "personLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "John Robert Schrieffer"
+      }
+    }`
+

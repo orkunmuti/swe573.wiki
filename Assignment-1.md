@@ -29,6 +29,7 @@ keep it up to date on regular basis.
 - [x] 1. Create a GitHub repository.
 
 It is possible to create a GitHub repo from your home page if you are signed in as shown below, this repo is opened that way.
+
 ![Create GitHub repo](https://i.imgur.com/rQRFWGQ.png)
 
 - [x] 2. Send me the GitHub repository URL via Piazza.

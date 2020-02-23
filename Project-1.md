@@ -1,7 +1,5 @@
 # We Are What We Eat
 
-## General Description
-
 This project is about understanding the food we eat. It focuses on the properties of food as well as our
 relationship with food. It is meant to serve as an awareness tool as well as a nutritional assistant for its
 users. Furthermore, it aims to serve food providers to provide helpful information about the food they

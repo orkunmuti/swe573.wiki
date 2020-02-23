@@ -1,6 +1,6 @@
 This page is created to document the requirements for the term project.
 
-# Requirements
+## Requirements
 
 1. Food providers as well as others users should be able to provide recipes.
 

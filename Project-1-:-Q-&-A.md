@@ -1,0 +1,1 @@
+This page is for documenting the Q & A part related to [Project 1](https://github.com/mutisama/swe573/blob/master/project/Swe573_Spring_2020_Project_Description.pdf). I will provide the answers as they come up.

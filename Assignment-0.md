@@ -24,6 +24,15 @@ This assignment is to be done for all other assignments. The list is shown below
 | Task                                 	| Duration(hour) 	| Type of work              	|
 |--------------------------------------	|----------------	|---------------------------	|
 | Create Github, open issues, labels.. 	| 2              	| Implementation            	|
-| Create documentation, wiki, readme   	| 4              	| Implementation            	|
+| Create documentation, wiki, readme   	| 4              	| Documentation            	|
 | Research Git                         	| 2              	| Research                  	|
 | Research WikiData                    	| 1              	| Research / Implementation 	|
+
+
+- [x] Assignment 2
+
+| Task                                 	| Duration(hour) 	| Type of work              	|
+|--------------------------------------	|----------------	|---------------------------	|
+| Requirement elicitation  	| 2              	| Research / Implementation            	|
+| Prepare questions   	| 1              	| Implementation            	|
+| Create documentation                        	| 2              	| Documentation                  	|

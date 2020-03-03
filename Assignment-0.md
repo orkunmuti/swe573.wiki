@@ -36,3 +36,12 @@ This assignment is to be done for all other assignments. The list is shown below
 | Requirement elicitation  	| 2              	| Research / Implementation            	|
 | Prepare questions   	| 1              	| Implementation            	|
 | Create documentation                        	| 2              	| Documentation                  	|
+
+- [x] Assignment 3
+
+| Task                                 	| Duration(hour) 	| Type of work              	|
+|--------------------------------------	|----------------	|---------------------------	|
+| Create personas  	| 1              	| Implementation / Documentation           	|
+| Create scenarios   	| 2              	| Implementation / Documentation            	|
+| Create acceptance criteria                       	| 1              	| Implementation / Documentation                  	|
+

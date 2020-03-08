@@ -41,3 +41,37 @@ provide.
 18. Users should also be provided with recommendations based on their preferences and restrictions.
 
 19. Users should be able to browse, search, advanced search ingredients and recipes.
+
+20. Users can create their own profile and fill their personal information.
+
+21. Users may tag posts using wikiData.
+
+21. Users can define their daily calorie and nutrient needs with min and max limits.
+
+22. Users can get food recommendation based on their daily calorie and nutrient intake levels.
+
+23. Recommended meals can be categorized like breakfast, lunch, dinner etc.
+
+24. Users are able to create new recipes from existing recipes by revising option.
+
+25. Users are able to edit and delete recipes.
+
+26. Users are able to create new ingredients with their and nutrient levels.
+
+27. Food providers can create their company page.
+
+28. Search function can show the food user searched for as well as the restaurants that provide the searched food.
+
+29. Users are able to see recipe details (steps to make it, title, description, time to make it)
+
+30. Search function has filtering and sorting capability based on ingredients, calorie levels, food providers etc.
+
+31. Users are able to set their privacy level. For example, who can see what they eat or not.
+
+32. Users are able to delete their accounts but still hold the recipes they created in the database.
+
+33. Users are able to download the recipe as pdf.
+
+34. Users are able to search for other users or food providers.
+
+35. Users should have a dashboard.

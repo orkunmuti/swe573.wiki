@@ -74,4 +74,4 @@ provide.
 
 34. Users are able to search for other users or food providers.
 
-35. Users should have a dashboard.
+35. Users should have a dashboard where they can see their daily, weekly activities in terms of nutrients they take.

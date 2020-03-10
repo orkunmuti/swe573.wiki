@@ -1,6 +1,6 @@
 This page is created to document the requirements for the term project.
 
-## Requirements
+## Functional Requirements
 
 1. Food providers as well as others users should be able to provide recipes.
 
@@ -75,3 +75,7 @@ provide.
 34. Users are able to search for other users or food providers.
 
 35. Users should have a dashboard where they can see their daily, weekly activities in terms of nutrients they take.
+
+## Non-Functional Requirements
+
+

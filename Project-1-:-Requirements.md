@@ -78,4 +78,28 @@ provide.
 
 ## Non-Functional Requirements
 
+1. The system shall be up 99% of the time.
 
+2. The landing page's response time should be under 5 seconds.
+
+3. API calls should response under 5 seconds.
+
+4. The overall system should be backed up every day.
+
+5. Required input fields should have validation.
+
+6. The communication between the server and the client should be encrypted over HTTPS.
+
+7. The system should be resilient against DDOS attacks.
+
+8. Passwords must use at least three of the four available character types: lowercase letters, uppercase letters, numbers, and symbols.
+
+9. Passwords can’t contain the user name or parts of the user’s full name, such as their first name.
+
+10. Data should be protected from unauthorized access.
+
+11. The system should handle at most 100 request/second.
+
+12. The system language should be English.
+
+13. The system should support these browsers: Google Chrome, Firefox, Safari (latest available versions)

@@ -98,7 +98,7 @@ provide.
 
 10. Data should be protected from unauthorized access.
 
-11. The system should handle at most 100 request/second.
+11. The system should handle 100 request/second.
 
 12. The system language should be English.
 

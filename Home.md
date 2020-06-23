@@ -15,3 +15,17 @@ Project management chart with timeline can be found in [Gant Chart](https://gith
 The source files to the application can be found here in [back-end](https://github.com/mutisama/swe573/tree/master/back-end).
 
 [Back-end](https://github.com/mutisama/swe573/tree/master/back-end) also includes front-end section in [public folder](https://github.com/mutisama/swe573/tree/master/back-end/src/public)
+
+In order to start using the application:
+- Install postgresql, create a empty database called ```foodstore```
+
+- ```psql -U postgres foodstore < backup.sql``` to create necessary tables in your database
+
+- cd to ```backend``` folder, create your ```.env``` file for necessary parameters, the structure to the .env file can be found here.
+
+- ```git clone https://github.com/mutisama/swe573.git```
+
+- cd to ```backend/src/public``` folder, run ``` npm install && npm run build```
+
+- cd back to ```backend``` and ```npm install && npm start```
+

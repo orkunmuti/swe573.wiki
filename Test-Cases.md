@@ -24,3 +24,22 @@
 | Test Case ID 	| Test scenario                           	| Test steps                                                        	| Test data                                                                                                                                                                        	| Expected results                                                                                                                                                                                                                                    	| Pass/Fail 	|
 |--------------	|-----------------------------------------	|-------------------------------------------------------------------	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-----------	|
 | 6            	| Calculate nutrients of ingredient array 	| Calculate nutrients by ingredient id array and return as an array 	| req.body = {          objectToSend :  {            searchArray :  [ 746776 ,  746777 ],            dataToSend :  {  '746776' :   100 ,  '746777' :   100  },         },       }  	| response . should . have . status ( 200 );            expect ( response . body ). to . be . an ( 'array' ). that . deep . includes ({              name :   'Protein' ,              amount :   4.87 ,              unitName :   'G' ,           }) 	| Pass      	|
+
+## Test results
+
+``` Recipes API
+    GET /api/recipes
+      ✓ It should get all the recipes (46ms)
+    GET /api/recipes/:id
+      ✓ It should get a recipe by id
+      ✓ It should not get a recipe by id
+    POST /api/ingredients
+query { filter: 'meat', pageNumber: 1 }
+      ✓ It should search for nutrients by filter and pageNumber (1232ms)
+    POST /api/ingredients/:id
+      ✓ It should get nutrient details by id (566ms)
+    POST /api/nutrients
+      ✓ It should calculate nutrients by ingredient id array (719ms)
+
+
+  6 passing (3s) ```

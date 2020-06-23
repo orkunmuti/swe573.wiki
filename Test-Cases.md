@@ -1,0 +1,18 @@
+| Test Case ID 	| Test scenario       	| Test steps                            	| Test data 	| Expected results                            	| Pass/Fail 	|
+|--------------	|---------------------	|---------------------------------------	|-----------	|---------------------------------------------	|-----------	|
+| 1            	| get all the recipes 	| get all recipes and  send as an array 	| none      	| status = 200 && respond.body = typeof array 	| Pass      	|
+
+
+| Test Case ID 	| Test scenario      	| Test steps                                 	| Test data           	| Expected results                                                                                                                                                                                                       	| Pass/Fail 	|
+|--------------	|--------------------	|--------------------------------------------	|---------------------	|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-----------	|
+| 2            	| Get a recipe by id 	| Get the recipe by id and send as an object 	| req.params.id = 169 	| status = 200 && respond.body = typeof object &&  response.body.should.have.property('ingredients') &&  response.body.should.have.property('user') && response . body . should . have . property ( 'id' ). eq ( '169' ) 	| Pass      	|
+
+
+| Test Case ID 	| Test scenario                 	| Test steps                                 	| Test data           	| Expected results                          	| Pass/Fail 	|
+|--------------	|-------------------------------	|--------------------------------------------	|---------------------	|-------------------------------------------	|-----------	|
+| 3            	| Should not get a recipe by id 	| Get the recipe by id and send as an object 	| req.params.id = 120 	| response . should . have . status ( 400 ) 	| Pass      	|
+
+
+| Test Case ID 	| Test scenario                                 	| Test steps                                                           	| Test data                                                                                                                                 	| Expected results                                                                                                                                                                        	| Pass/Fail 	|
+|--------------	|-----------------------------------------------	|----------------------------------------------------------------------	|-------------------------------------------------------------------------------------------------------------------------------------------	|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-----------	|
+| 4            	| search for nutrients by filter and pageNumber 	| Search for nutrients by filter and pageNumber, send paginated result 	| query  = {          filter :   'meat' ,          pageNumber :   1 ,       } && Authorization :   `Bearer  ${ process . env . MOCK_TOKEN } 	| response . should . have . status ( 200 );            response . body . should . be . a ( 'object' );            response . body . should . have . property ( 'currentPage' ). eq ( 1 ) 	| Pass      	|

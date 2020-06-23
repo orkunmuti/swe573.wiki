@@ -6,41 +6,41 @@ All api endpoints can be reached from ```http://{deployment-url}/api/```
 
 ### SIGN UP
 
-```/signup```
+POST ```/signup``` 
 
 ### SIGN IN
 
-```/signin```
+POST ```/signin```
 
 ### GET USER DETAILS
 
-```/users/:id, authenticateToken, getUser);```
+GET ```/users/:id, authenticateToken, getUser);```
 
 ### UPDATE USER
 
-```/users/:id```
+POST ```/users/:id```
 
 ## Recipe endpoints
 
 ### CREATE RECIPE
 
-```/recipes```
+POST ```/recipes```
 
 ### UPDATE RECIPE
-```/recipes/:id```
+PUT ```/recipes/:id```
 
 ### GET RECIPE
-```/recipes/:id```
+GET ```/recipes/:id```
 
 ### GET ALL RECIPES
-```/recipes```
+GET ```/recipes```
 
 ### GET INGREDIENT
-```/ingredients/:id```
+GET ```/ingredients/:id```
 
 ### SEARCH INGREDIENT
-```/ingredients```
+POST ```/ingredients```
 
 ### CALCULATE NUTRIENTS
-```/nutrients```
+POST ```/nutrients```
 

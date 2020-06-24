@@ -1,5 +1,11 @@
 Welcome to the **SWE 573** wiki! 
 
+[Live demo](http://3.127.248.60/recipes)
+
+[API endpoint](http://3.127.248.60/api/)
+
+[Request example for API](http://3.127.248.60/api/recipes)
+
 This wiki includes the details about the work done throughout the course. You can find the course details [here](https://www.cmpe.boun.edu.tr/tr/courses/swe573).
 
 You can see the detailed work on the assignments from the links given below:
@@ -36,4 +42,7 @@ In order to start using the application:
 
 ## Nutrition Calculation
 
-The related code to the nutrition calculation can be found [here](https://github.com/mutisama/swe573/blob/master/back-end/src/api/controllers/recipeController.js)
+[The related code to the nutrition calculation for back-end](https://github.com/mutisama/swe573/blob/master/back-end/src/api/controllers/recipeController.js)
+
+## REST API
+

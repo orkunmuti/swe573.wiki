@@ -25,6 +25,12 @@ The source files to the application can be found here in [back-end](https://gith
 
 [Back-end](https://github.com/mutisama/swe573/tree/master/back-end) also includes front-end section in [public folder](https://github.com/mutisama/swe573/tree/master/back-end/src/public)
 
+## Requirements and Q&A
+
+(Requirements)[https://github.com/mutisama/swe573/wiki/Project-1-:-Requirements]
+
+(Q&A)[https://github.com/mutisama/swe573/wiki/Project-1-:-Q-&-A]
+
 ## UML diagram and user scenario
 
 [Class diagram](https://github.com/mutisama/swe573/wiki/Project-1:-Class-Diagram)

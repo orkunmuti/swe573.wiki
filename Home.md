@@ -25,6 +25,16 @@ The source files to the application can be found here in [back-end](https://gith
 
 [Back-end](https://github.com/mutisama/swe573/tree/master/back-end) also includes front-end section in [public folder](https://github.com/mutisama/swe573/tree/master/back-end/src/public)
 
+## UML diagram and user scenario
+
+[Class diagram](https://github.com/mutisama/swe573/wiki/Project-1:-Class-Diagram)
+
+[Use case diagrams](https://github.com/mutisama/swe573/wiki/Project-1:-Use-Case-Diagram)
+
+[Sequence diagrams](https://github.com/mutisama/swe573/wiki/Project-1:-Sequence-Diagram)
+
+[User scenarios](https://github.com/mutisama/swe573/wiki/Project-1:-Scenarios-and-Mockups)
+
 ## Using App
 
 In order to start using the application:
@@ -47,3 +57,7 @@ In order to start using the application:
 ## REST API
 
 From the related [endpoint](http://3.127.248.60/api/), you are able to trigger various functions. For example: Get Recipes, Calculate nutrients, Update user profile etc. The documentation for the endpoint is in the [REST API](https://github.com/mutisama/swe573/wiki/REST-API) section of wiki.
+
+## Tests
+
+Application passes all the test written, these are in the [Test Cases](https://github.com/mutisama/swe573/wiki/Test-Cases) of wiki

@@ -71,7 +71,7 @@ dislikes.
 
 * Users are able to create new ingredients with their and nutrient levels.
 
-Food provider requirements### 
+### Food provider requirements 
 
 * Food providers as well as others users should be able to provide recipes.
 

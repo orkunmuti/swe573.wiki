@@ -67,3 +67,7 @@ From the related [endpoint](http://3.127.248.60/api/), you are able to trigger v
 ## Tests
 
 Application passes all the test written, these are in the [Test Cases](https://github.com/mutisama/swe573/wiki/Test-Cases) of wiki
+
+## Deployment
+
+Application is deployed on a AWS EC2 Ubuntu machine, can be reached from ```http://3.127.248.60```

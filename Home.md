@@ -46,3 +46,4 @@ In order to start using the application:
 
 ## REST API
 
+From the related[endpoint](http://3.127.248.60/api/), you are able to trigger various functions. For example: Get Recipes, Calculate nutrients, Update user profile etc. The documentation for the endpoint is in the [REST API](https://github.com/mutisama/swe573/wiki/REST-API) section of wiki.

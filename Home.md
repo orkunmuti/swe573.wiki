@@ -34,3 +34,6 @@ In order to start using the application:
 
 - cd back to ```backend``` and ```npm install && npm start```
 
+## Nutrition Calculation
+
+The related code to the nutrition calculation can be found [here](https://github.com/mutisama/swe573/blob/master/back-end/src/api/controllers/recipeController.js)

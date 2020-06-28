@@ -14,6 +14,8 @@ You can see the detailed work on the assignments from the links given below:
 
 - [x] [Assignment 0](https://github.com/mutisama/swe573/wiki/Assignment-0)
 - [x] [Assignment 1](https://github.com/mutisama/swe573/wiki/Assignment-1)
+- [x] [Assignment 2](https://github.com/mutisama/swe573/wiki/Assignment-2)
+- [x] [Assignment 3](https://github.com/mutisama/swe573/wiki/Assignment-3)
 
 The [research section](https://github.com/mutisama/swe573/wiki/research) includes the research work.
 
@@ -42,6 +44,13 @@ The source files to the application can be found here in [back-end](https://gith
 [User scenarios](https://github.com/mutisama/swe573/wiki/Project-1:-Scenarios-and-Mockups)
 
 ## Using App
+
+### Tech Stack
+
+Back-end : NodeJS + Express
+Front-end : React
+Database: PostgreSQL
+Deployment: AWS Ubuntu machine
 
 In order to start using the application:
 - Install postgresql, create a empty database called ```foodstore```
